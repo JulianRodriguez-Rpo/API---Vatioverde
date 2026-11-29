@@ -1,0 +1,12 @@
+# Dependencias: se instalan con npm install
+node_modules/
+
+# Base de datos: se crea con "npm run crear-bd" y no se sube al repositorio
+api/datos/*.db
+
+# Archivos generados por Next.js
+front/.next/
+front/out/
+
+# Variables de entorno locales
+.env
